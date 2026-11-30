@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: wil42
-        image: wil42/playground:v2
+        image: wil42/playground:v1
         ports:
         - containerPort: 8888
 ---
@@ -33,4 +33,3 @@ spec:
   ports:
   - port: 8888
     targetPort: 8888
-    nodePort: 30088
